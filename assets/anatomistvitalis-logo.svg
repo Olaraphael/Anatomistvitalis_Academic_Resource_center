@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" role="img" aria-labelledby="title desc">
+<title id="title">Anatomist Vitalis Academic Resource Center logo</title><desc id="desc">Green circular emblem enclosing a navy AV monogram and a medical staff with wings and entwined serpents, above the words Anatomist Vitalis Academic Resource Center.</desc>
+<defs><linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00b878"/><stop offset="1" stop-color="#008b59"/></linearGradient><linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#123f91"/><stop offset="1" stop-color="#001b58"/></linearGradient></defs>
+<rect width="1200" height="1000" fill="#fff"/>
+<g fill="none" stroke="url(#green)" stroke-width="30" stroke-linecap="round"><path d="M305 565C200 430 245 218 405 104C550 2 785 7 918 102"/><path d="M333 125C475 4 725 18 854 98"/><path d="M890 365C965 545 852 735 680 780"/><path d="M900 390C914 550 820 700 694 750"/></g>
+<circle cx="600" cy="400" r="300" fill="none" stroke="url(#green)" stroke-width="25"/>
+<g fill="url(#blue)" stroke="#061d59" stroke-width="5" stroke-linejoin="round">
+<path d="M295 565L455 205Q463 188 478 205L673 565L608 565L550 458L421 458L400 500L520 500L548 565L300 565Z"/>
+<path d="M500 205L595 205L730 420L800 530L738 610L500 205Z"/>
+</g>
+<g fill="url(#blue)" stroke="#071d58" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M770 195C720 165 675 165 635 184C666 210 706 218 756 210C710 225 681 239 647 228C683 255 724 254 760 230C729 259 710 270 684 266C715 289 747 278 772 248Z"/>
+<path d="M790 195C840 165 885 165 925 184C894 210 854 218 804 210C850 225 879 239 913 228C877 255 836 254 800 230C831 259 850 270 876 266C845 289 813 278 788 248Z"/>
+<path d="M779 190C770 165 783 145 798 145C813 145 826 165 817 190L811 330L785 330Z"/>
+<path d="M784 315C735 300 715 332 744 356C760 370 786 368 798 389C813 414 781 432 765 449C741 475 757 506 789 520C817 532 827 551 806 570" fill="none" stroke-width="12"/>
+<path d="M810 315C859 300 879 332 850 356C834 370 808 368 796 389C781 414 813 432 829 449C853 475 837 506 805 520C777 532 767 551 788 570" fill="none" stroke-width="12"/>
+</g>
+<path d="M798 325V575" stroke="#061d59" stroke-width="8" fill="none"/><path d="M788 355L798 365L808 355L808 382L798 392L788 382Z" fill="#fff" stroke="#061d59" stroke-width="5"/>
+<text x="600" y="875" text-anchor="middle" font-family="Georgia,serif" font-size="100" font-weight="bold" letter-spacing="1" fill="#071f60">ANATOMIST VITALIS</text>
+<path d="M35 920H170M1030 920H1165" stroke="#00a96c" stroke-width="9"/>
+<text x="600" y="947" text-anchor="middle" font-family="Georgia,serif" font-size="53" fill="#071f60">Academic Resource Center</text>
+</svg>
