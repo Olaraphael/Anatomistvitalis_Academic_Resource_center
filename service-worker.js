@@ -1,9 +1,10 @@
-const CACHE_NAME = "anatomistvitalis-pwa-v71";
+const CACHE_NAME = "anatomistvitalis-pwa-v72";
 const CORE_ASSETS = [
   "./home.html",
   "./about.html",
   "./library.html",
   "./regional-anatomy/index.html",
+  "./regional-landmarks/index.html",
   "./topics/head-neck-regional-anatomy/index.html",
   "./topics/upper-limb-regional-anatomy/index.html",
   "./topics/thoracic-organs-anatomy/index.html",
@@ -193,9 +194,29 @@ self.addEventListener("install", event => {
   event.waitUntil(
     caches.open(CACHE_NAME)
       .then(cache => Promise.allSettled(CORE_ASSETS.map(asset => cache.add(asset))))
-      .then(results => {
+      .then(async results => {
         const failed = results.filter(result => result.status === "rejected").length;
         if (failed) console.warn("Some optional offline assets could not be cached:", failed);
+
+        // Pre-cache every image referenced by the core learning pages.
+        // This includes same-origin diagrams and cross-origin images that permit caching.
+        const imageUrls = new Set();
+        await Promise.all(CORE_ASSETS.map(async asset => {
+          try {
+            const pageUrl = new URL(asset, self.registration.scope);
+            const page = await caches.match(pageUrl.href);
+            if (!page) return;
+            const html = await page.clone().text();
+            for (const match of html.matchAll(/<img\\b[^>]*?src=["']([^"'\\s]+)["']/gi)) {
+              try { imageUrls.add(new URL(match[1], pageUrl).href); } catch (_) {}
+            }
+          } catch (_) {}
+        }));
+        const imageResults = await Promise.allSettled(
+          [...imageUrls].map(url => caches.open(CACHE_NAME).then(cache => cache.add(url)))
+        );
+        const imageFailures = imageResults.filter(result => result.status === "rejected").length;
+        if (imageFailures) console.warn("Some images require an online first load before they can be available offline:", imageFailures);
         return self.skipWaiting();
       })
   );
@@ -213,6 +234,27 @@ self.addEventListener("fetch", event => {
   const request = event.request;
   if (request.method !== "GET") return;
   const url = new URL(request.url);
+
+  // Cache images on first successful request, including approved cross-origin image hosts.
+  // Core-page images are also pre-cached during installation where the host permits it.
+  if (request.destination === "image") {
+    event.respondWith(
+      caches.open(CACHE_NAME).then(async cache => {
+        const cached = await cache.match(request);
+        if (cached) return cached;
+        try {
+          const response = await fetch(request);
+          if (response && (response.ok || response.type === "opaque")) {
+            await cache.put(request, response.clone());
+          }
+          return response;
+        } catch (_) {
+          return cached || Response.error();
+        }
+      })
+    );
+    return;
+  }
   if (url.origin !== self.location.origin) return;
 
   if (request.mode === "navigate") {
