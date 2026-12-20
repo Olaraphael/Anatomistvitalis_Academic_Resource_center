@@ -275,3 +275,10 @@ A visual anatomy atlas is already present at [topics/visual-atlas](topics/visual
 ### Overall status
 
 **Regional anatomy: expanded but not yet complete.** The upper limb page remains the most developed. Head and neck, thorax, abdomen and lower limb received major content expansions on 20 December 2026. Pelvis and perineum also contain expanded muscle and clinical sections. All seven still require a structured second pass for comprehensive muscle tables, visual teaching resources, source verification and specialist review. No page should be labelled complete solely because it contains an advanced heading or a muscle table.
+
+
+### Regional anatomy expansion follow-up — 20 December 2026
+
+A further targeted expansion was committed across all seven regional course pages. The changes add cervical muscle groups and nerve localisation; upper-limb peripheral nerve and arterial pathway checkpoints; thoracic neurovascular relationships; abdominal arterial territories, portal circulation and cross-sectional orientation; pelvic vascular and autonomic organisation; perineal arterial, venous and lymphatic pathways; and ankle, hindfoot, midfoot and forefoot joint complexes. Each regional lesson now has a direct return link to the regional course hub and a traceable core reference list naming standard editions of Moore, Gray's Anatomy for Students, Gray's Anatomy and Netter. The abdominal course title was clarified to reflect its expanded visceral and peritoneal coverage.
+
+The changes improve topic coverage and navigation, but do not establish final academic completion. Remaining requirements are a sentence-by-sentence specialist fact-check, checking all tables against current anatomical references, verifying every external image's actual licence and attribution, testing image rendering and internal links in a live mobile browser, and completing keyboard and screen-reader accessibility checks. Do not describe the regional curriculum as expert-certified or fully complete until those checks have been performed.
