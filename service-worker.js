@@ -1,10 +1,19 @@
-const CACHE_NAME = "anatomistvitalis-pwa-v72";
+const CACHE_NAME = "anatomistvitalis-pwa-v73";
 const CORE_ASSETS = [
   "./home.html",
   "./about.html",
   "./library.html",
   "./regional-anatomy/index.html",
   "./regional-landmarks/index.html",
+  "./topics/head-neck-regional-anatomy/head-neck-advanced-regions/",
+  "./topics/head-neck-regional-anatomy/head-neck-advanced-regions/index.html",
+  "./topics/head-neck-regional-anatomy/head-neck-muscle-anatomy/",
+  "./topics/head-neck-regional-anatomy/head-neck-muscle-anatomy/index.html",
+  "./topics/head-neck-regional-anatomy/head-neck-deep-spaces/",
+  "./topics/head-neck-regional-anatomy/head-neck-deep-spaces/index.html",
+  "./topics/head-neck-regional-anatomy/head-neck-nerve-localisation/",
+  "./topics/head-neck-regional-anatomy/head-neck-nerve-localisation/index.html",
+
   "./topics/head-neck-regional-anatomy/index.html",
   "./topics/upper-limb-regional-anatomy/index.html",
   "./topics/thoracic-organs-anatomy/index.html",
