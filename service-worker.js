@@ -1,5 +1,7 @@
-const CACHE_NAME = "anatomistvitalis-pwa-v73";
+const CACHE_NAME = "anatomistvitalis-pwa-v74";
 const CORE_ASSETS = [
+  "topics/perineum-pudendal-nerve/advanced-perineum-and-sphincters/",
+  "topics/lower-limb-regional-anatomy/advanced-lower-limb-and-foot/",
   "./home.html",
   "./about.html",
   "./library.html",
