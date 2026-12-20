@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Anatomistvitalis Academic Resource Center",
   "short_name": "Anatomistvitalis",
-  "description": "Free anatomy, neuroanatomy, embryology, histology and physiology lessons with original diagrams, mnemonics and revision quizzes.",
+  "description": "An international open learning platform for anatomy, physiology, pathophysiology, pathology, rehabilitation and biomedical research.",
   "lang": "en",
   "start_url": "./",
   "scope": "./",
@@ -52,8 +52,8 @@
     {
       "name": "Browse lessons",
       "short_name": "Lessons",
-      "description": "Open the anatomy and biomedical lesson library",
-      "url": "./#library",
+      "description": "Choose a subject and open its organised learning hub",
+      "url": "./home.html",
       "icons": [
         {
           "src": "./icons/icon-192.png",
