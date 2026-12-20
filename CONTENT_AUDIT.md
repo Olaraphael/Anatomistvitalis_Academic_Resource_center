@@ -31,7 +31,7 @@ The `topics/` directory contains **130 topic articles** after the 14 October pel
 | Article | Current audit status |
 |---|---|
 | [abdominal-regions-lines](topics/abdominal-regions-lines/) | Baseline structure inventoried; detailed content review pending |
-| [abdominal-wall-anatomy](topics/abdominal-wall-anatomy/) | Targeted remediation committed; continue full content and fact-check |
+| [abdominal-wall-anatomy](topics/abdominal-wall-anatomy/) | Expanded beyond abdominal wall to peritoneum, foregut/midgut/hindgut, viscera, portal system, kidneys, autonomics and lymphatics on 20 December; dedicated organ diagrams and expert fact-check remain |
 | [acid-base-fluid-balance](topics/acid-base-fluid-balance/) | Targeted remediation committed; continue full content and fact-check |
 | [anatomical-language](topics/anatomical-language/) | Expanded with worked examples, common errors and retrieval practice on 23 October; subject-matter and source review still pending |
 | [anatomical-movements](topics/anatomical-movements/) | Targeted remediation committed; continue full content and fact-check |
@@ -86,7 +86,7 @@ The `topics/` directory contains **130 topic articles** after the 14 October pel
 | [haemostasis-coagulation](topics/haemostasis-coagulation/) | Targeted remediation committed; continue full content and fact-check |
 | [hand-anatomy](topics/hand-anatomy/) | Targeted remediation committed; continue full content and fact-check |
 | [head](topics/head/) | Targeted remediation committed; continue full content and fact-check |
-| [head-neck-regional-anatomy](topics/head-neck-regional-anatomy/) | Baseline structure inventoried; detailed content review pending |
+| [head-neck-regional-anatomy](topics/head-neck-regional-anatomy/) | Expanded with skull base, orbit, cavernous sinus, cervical fascia, pharynx, larynx and lymphatic pathways on 20 December; expert fact-check and further visual expansion remain |
 | [histology-introduction](topics/histology-introduction/) | Baseline structure inventoried; detailed content review pending |
 | [homeostasis](topics/homeostasis/) | Targeted remediation committed; continue full content and fact-check |
 | [immunology-intro](topics/immunology-intro/) | Baseline structure inventoried; detailed content review pending |
@@ -94,7 +94,7 @@ The `topics/` directory contains **130 topic articles** after the 14 October pel
 | [joints-classification](topics/joints-classification/) | Baseline structure inventoried; detailed content review pending |
 | [levels-of-organisation](topics/levels-of-organisation/) | Targeted remediation committed; continue full content and fact-check |
 | [limbic-system-memory](topics/limbic-system-memory/) | Baseline structure inventoried; detailed content review pending |
-| [lower-limb-regional-anatomy](topics/lower-limb-regional-anatomy/) | Baseline structure inventoried; detailed content review pending |
+| [lower-limb-regional-anatomy](topics/lower-limb-regional-anatomy/) | Expanded with hip and knee mechanics, popliteal fossa, leg compartments, arterial and venous pathways, lymphatics and gait on 20 December; expert fact-check and further muscle tables remain |
 | [lung-histology-gas-barrier](topics/lung-histology-gas-barrier/) | Baseline structure inventoried; detailed content review pending |
 | [lymphatic-system-anatomy](topics/lymphatic-system-anatomy/) | Baseline structure inventoried; detailed content review pending |
 | [meninges](topics/meninges/) | Targeted remediation committed; continue full content and fact-check |
@@ -268,4 +268,4 @@ A focused structural and content-depth audit was completed on the seven regional
 
 ### Overall status
 
-**Regional anatomy: expanded but not yet complete.** The upper limb page is the most developed. The other six pages have meaningful foundations and selected advanced sections, but their current length and topic coverage do not yet meet the intended comprehensive, clinically oriented standard. No page should be labelled complete solely because it contains an advanced heading or a muscle table.
+**Regional anatomy: expanded but not yet complete.** The upper limb page remains the most developed. Head and neck, thorax, abdomen and lower limb received major content expansions on 20 December 2026. Pelvis and perineum also contain expanded muscle and clinical sections. All seven still require a structured second pass for comprehensive muscle tables, visual teaching resources, source verification and specialist review. No page should be labelled complete solely because it contains an advanced heading or a muscle table.
