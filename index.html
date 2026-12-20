@@ -22,12 +22,12 @@ nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(10px,1.8v
 .anatomyGhost{position:absolute;z-index:-1;width:min(33vw,390px);opacity:.16;filter:drop-shadow(0 0 22px #16aaff);pointer-events:none}.ghostLeft{left:-8%;top:15%}.ghostRight{right:-8%;top:8%;width:min(30vw,350px)}
 .emblemStage{height:500px;display:grid;place-items:center;position:relative;perspective:1100px}.orbit{position:absolute;width:min(42vw,570px);height:170px;border:3px solid transparent;border-top-color:#2ce5ff;border-bottom-color:#ffc84d;border-radius:50%;transform:rotate(-13deg);filter:drop-shadow(0 0 12px #00bfff);animation:orbitGlow 3s ease-in-out infinite alternate}
 .orbit.two{width:min(46vw,630px);height:205px;transform:rotate(13deg);border-top-color:#ffc84d;border-bottom-color:#078aff;animation-delay:-1.5s}
-.coin{width:clamp(250px,28vw,390px);aspect-ratio:1;border-radius:50%;position:relative;transform-style:preserve-3d;animation:coinTurn 16s linear infinite;filter:drop-shadow(0 20px 24px #0009)}
-.coinFace{position:absolute;inset:0;border-radius:50%;display:grid;place-items:center;backface-visibility:hidden;background:radial-gradient(circle at 35% 25%,#fff 0,#dce8f3 48%,#a7b8cc 78%,#fff 100%);border:15px solid #00ad70;box-shadow:inset 0 0 0 7px #075f49,inset 0 0 30px #183c5b,0 0 0 8px #d9eaff,0 0 25px #00bfff}
-.coinFace:before{content:"";position:absolute;inset:13px;border:3px solid #18d28b;border-radius:50%;box-shadow:inset 0 0 12px #00a86b}
-.coinFace img{width:82%;height:82%;object-fit:contain;position:relative;z-index:1;filter:drop-shadow(0 8px 6px #001c56)}
-.coinBack{transform:rotateY(180deg);background:radial-gradient(circle,#fff,#b6c7d9);display:grid;place-items:center;color:#082c68;font:900 34px Georgia,serif;text-align:center;padding:30px}
-.coinEdge{position:absolute;inset:0;border-radius:50%;transform:translateZ(-8px);background:repeating-linear-gradient(90deg,#c18a2c 0 4px,#fff0c2 4px 8px,#8d6224 8px 12px);box-shadow:0 0 22px #ffc84d}
+.coin{width:clamp(270px,30vw,420px);aspect-ratio:1;border-radius:30px;position:relative;transform-style:preserve-3d;animation:coinTurn 18s linear infinite;filter:drop-shadow(0 22px 28px #000a)}
+.coinFace{position:absolute;inset:0;border-radius:30px;display:grid;place-items:center;backface-visibility:hidden;background:linear-gradient(145deg,#fff,#dce8f3 48%,#a7b8cc 78%,#fff);border:12px solid #00ad70;box-shadow:inset 0 0 0 6px #075f49,inset 0 0 30px #183c5b,0 0 0 7px #d9eaff,0 0 25px #00bfff}
+.coinFace:before{content:"";position:absolute;inset:10px;border:3px solid #18d28b;border-radius:20px;box-shadow:inset 0 0 12px #00a86b;pointer-events:none}
+.coinFace img{width:94%;height:94%;object-fit:contain;position:relative;z-index:1;border-radius:14px;filter:drop-shadow(0 8px 6px #001c56)}
+.coinBack{transform:rotateY(180deg);border-radius:30px;background:linear-gradient(145deg,#fff,#b6c7d9);display:grid;place-items:center;color:#082c68;font:900 34px Georgia,serif;text-align:center;padding:30px}
+.coinEdge{position:absolute;inset:0;border-radius:30px;transform:translateZ(-8px);background:repeating-linear-gradient(90deg,#c18a2c 0 4px,#fff0c2 4px 8px,#8d6224 8px 12px);box-shadow:0 0 22px #ffc84d}
 .pedestal{position:absolute;bottom:2px;width:min(600px,90%);height:100px;border-radius:50% 50% 24px 24px;background:linear-gradient(180deg,#c5edff,#0c5bb7 16%,#061a46 45%,#01091e 70%,#078bff 74%,#061a46);border:4px solid #56d9ff;box-shadow:0 0 20px #009cff,0 18px 35px #0009;transform:perspective(500px) rotateX(12deg)}
 .pedestal:before{content:"";position:absolute;left:8%;right:8%;top:-15px;height:35px;border-radius:50%;border:5px solid #e8faff;background:radial-gradient(ellipse,#25bfff,#07366d 70%);box-shadow:0 0 20px #00c8ff}
 .pedestalText{position:absolute;bottom:20px;left:0;right:0;text-align:center;font:700 clamp(15px,2vw,24px) Georgia,serif;text-shadow:0 2px 6px #000}
@@ -53,7 +53,7 @@ nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(10px,1.8v
 <div class="sideCopy"><h1>Global <span>Learning</span> Platform</h1><p>for Anatomy and Allied Health Sciences</p></div>
 <div class="emblemStage" aria-label="Animated three dimensional Anatomistvitalis emblem">
 <div class="orbit"></div><div class="orbit two"></div>
-<div class="coin"><div class="coinEdge"></div><div class="coinFace"><img src="./assets/anatomistvitalis-mark.svg" alt="Anatomist Vitalis AV medical emblem"></div><div class="coinFace coinBack">ANATOMIST<br>VITALIS<br><small>ACADEMIC RESOURCE CENTER</small></div></div>
+<div class="coin"><div class="coinEdge"></div><div class="coinFace"><img src="./assets/anatomistvitalis-original.webp" alt="Original, unaltered Anatomist Vitalis Academic Resource Center brand logo"></div><div class="coinFace coinBack">ANATOMIST<br>VITALIS<br><small>ACADEMIC RESOURCE CENTER</small></div></div>
 <div class="pedestal"><div class="pedestalText">ANATOMIST VITALIS · Academic Resource Center</div></div>
 </div>
 <div class="sideCopy right"><h1>Knowledge <span>Today,</span></h1><p>Better Healthcare Tomorrow</p></div>
