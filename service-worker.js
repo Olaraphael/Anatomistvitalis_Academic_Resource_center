@@ -1,6 +1,7 @@
-const CACHE_NAME = "anatomistvitalis-pwa-v70";
+const CACHE_NAME = "anatomistvitalis-pwa-v71";
 const CORE_ASSETS = [
   "./home.html",
+  "./about.html",
   "./library.html",
   "./regional-anatomy/index.html",
   "./topics/head-neck-regional-anatomy/index.html",
