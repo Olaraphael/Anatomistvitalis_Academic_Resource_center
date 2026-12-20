@@ -1,5 +1,13 @@
-const CACHE_NAME = "anatomistvitalis-pwa-v68";
+const CACHE_NAME = "anatomistvitalis-pwa-v69";
 const CORE_ASSETS = [
+  "./regional-anatomy/index.html",
+  "./topics/head-neck-regional-anatomy/index.html",
+  "./topics/upper-limb-regional-anatomy/index.html",
+  "./topics/thoracic-organs-anatomy/index.html",
+  "./topics/abdominal-wall-anatomy/index.html",
+  "./topics/pelvis-perineum-anatomy/index.html",
+  "./topics/perineum-pudendal-nerve/index.html",
+  "./topics/lower-limb-regional-anatomy/index.html",
   "./topics/pelvic-clinical-obstetric-anatomy/index.html",
   "./topics/perineum-pudendal-nerve/index.html",
   "./topics/pelvic-floor-continence/index.html",
