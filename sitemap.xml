@@ -151,4 +151,8 @@
   <url><loc>https://olaraphael.github.io/Anatomistvitalis_Academic_Resource_center/systemic-embryology/</loc></url>
   <url><loc>https://olaraphael.github.io/Anatomistvitalis_Academic_Resource_center/neuroanatomy/</loc></url>
   <url><loc>https://olaraphael.github.io/Anatomistvitalis_Academic_Resource_center/regional-landmarks/</loc></url>
+  <url><loc>https://olaraphael.github.io/Anatomistvitalis_Academic_Resource_center/topics/head-neck-regional-anatomy/head-neck-advanced-regions/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://olaraphael.github.io/Anatomistvitalis_Academic_Resource_center/topics/head-neck-regional-anatomy/head-neck-muscle-anatomy/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://olaraphael.github.io/Anatomistvitalis_Academic_Resource_center/topics/head-neck-regional-anatomy/head-neck-deep-spaces/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://olaraphael.github.io/Anatomistvitalis_Academic_Resource_center/topics/head-neck-regional-anatomy/head-neck-nerve-localisation/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
