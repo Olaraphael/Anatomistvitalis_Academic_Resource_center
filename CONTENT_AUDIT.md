@@ -216,3 +216,12 @@ The first lightweight link scan reported two false positives caused by root-rela
 - Added source/licence register entries for the new skull, compact-bone and historical muscle-plate images. Images are rendered inline, not as linked thumbnails, and captions distinguish real specimens from historical illustrations.
 - Refreshed service-worker cache to v58 so the new articles and images can be fetched rather than remaining behind stale cache entries.
 - The repository contains 130 topic index pages. A size-based triage identified several hubs and lessons for further review; file size is only a prioritisation signal, not proof of quality. Continue article-by-article and verify scientific detail, link targets, actual image rendering and licence attribution.
+
+
+## Advanced regional anatomy expansion — 20 December 2026
+
+- Added [Advanced Regional and Clinical Anatomy curriculum hub](regional-anatomy/) and linked it from the Anatomy subject curriculum.
+- Expanded [Upper limb regional anatomy](topics/upper-limb-regional-anatomy/) with developmental anatomy, bone-by-bone osteology, joint anatomy, muscle attachments and actions, brachial plexus, arterial and venous pathways, lymphatic drainage, fascial spaces, surface examination, clinical cases, mnemonics and self-assessment.
+- Existing regional pages remain in place. This is a staged expansion, not a declaration that all seven regional courses have reached the advanced target.
+- Remaining regional expansion priorities: head and neck; thorax; abdomen; pelvis; perineum; lower limb. Review and cross-link the existing dedicated pages rather than deleting or replacing their content.
+- Quality-control requirement: verify all anatomical details against current standard references, check image licences and alt text, test internal links and mobile rendering, and obtain expert review before describing the regional curriculum as complete.
