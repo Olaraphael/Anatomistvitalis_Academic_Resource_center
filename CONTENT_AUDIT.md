@@ -1,6 +1,6 @@
 # Anatomistvitalis Academic Resource Center — Content Audit
 
-Audit tracker refreshed: 23 October 2026.
+Audit tracker refreshed: 20 December 2026.
 
 ## Scope and method
 
@@ -225,3 +225,47 @@ The first lightweight link scan reported two false positives caused by root-rela
 - Existing regional pages remain in place. This is a staged expansion, not a declaration that all seven regional courses have reached the advanced target.
 - Remaining regional expansion priorities: head and neck; thorax; abdomen; pelvis; perineum; lower limb. Review and cross-link the existing dedicated pages rather than deleting or replacing their content.
 - Quality-control requirement: verify all anatomical details against current standard references, check image licences and alt text, test internal links and mobile rendering, and obtain expert review before describing the regional curriculum as complete.
+
+
+## Regional anatomy audit: 20 December 2026
+
+### Scope
+
+A focused structural and content-depth audit was completed on the seven regional course pages below. The checks covered page structure, mobile metadata, headings, section organisation, duplicate element IDs, in-page anchor targets, learning features, image presence, references and approximate visible word count. This is a repository-level editorial audit. It is not a substitute for independent specialist review of every anatomical statement, image licence verification or browser-based accessibility testing.
+
+### Findings by regional page
+
+| Regional page | Approximate visible words | Audit finding |
+|---|---:|---|
+| [Head and neck](topics/head-neck-regional-anatomy/) | 1,970 | Foundational overview and selected muscle detail are present. Major areas still need substantial expansion, particularly skull and cranial fossae, orbit, ear, nasal and oral cavities, pharyngeal spaces, cervical fascia, cranial nerve pathways, arterial and venous anatomy, lymphatic drainage and imaging. |
+| [Upper limb](topics/upper-limb-regional-anatomy/) | 7,094 | The most developed regional page. It includes osteology, joints, muscle groups, brachial plexus, spaces, vascular and lymphatic pathways, clinical localisation and self-assessment. Further checks are still required for complete muscle-by-muscle attachment coverage, hand and wrist detail, diagrams and source quality. |
+| [Thorax](topics/thoracic-organs-anatomy/) | 1,868 | The page covers core thoracic organisation, pleura, mediastinum, diaphragm, selected muscles and clinical concepts. It remains introductory rather than comprehensive. Detailed heart and great-vessel relations, bronchopulmonary segments, lung root and hilum, oesophagus, thoracic duct, autonomic pathways, lymphatics and thoracic imaging require expansion. |
+| [Abdomen](topics/abdominal-wall-anatomy/) | 1,814 | The page focuses on abdominal wall, inguinal canal, hernias and selected posterior wall muscles. It does not yet constitute a complete regional abdomen course. Peritoneum, mesenteries, abdominal viscera, organ relations, coeliac and mesenteric vessels, portal system, autonomics, lymphatics and cross-sectional anatomy require dedicated coverage. |
+| [Pelvis](topics/pelvis-perineum-anatomy/) | 3,872 | The page includes pelvic boundaries, support, selected pelvic muscles, organ relationships and clinical integration. It still needs deeper treatment of pelvic osteology and measurements, joints and ligaments, fascia, peritoneal reflections, organ-by-organ relations, vascular branches, venous plexuses, lymphatic drainage and imaging. |
+| [Perineum](topics/perineum-pudendal-nerve/) | 3,287 | The page has useful coverage of triangles, pouches, pudendal pathways, perineal muscles, sphincters and clinical relationships. More detail is needed on anal canal anatomy, erectile tissue, external genital anatomy, fascial continuity, vascular branching, lymphatic drainage and clinical imaging. |
+| [Lower limb](topics/lower-limb-regional-anatomy/) | 2,109 | The page covers major regions, selected muscle groups, intrinsic foot muscles, compartments and clinical nerve pathways. It needs substantial expansion of hip and knee joints, ligament complexes, thigh and leg muscle attachments, popliteal fossa, arterial anastomoses, venous and lymphatic drainage, gait and imaging. |
+
+### Technical checks completed
+
+- All seven pages contain the expected HTML document, head, body and footer closing elements.
+- All seven pages contain a viewport declaration and the site author attribution.
+- No duplicate HTML IDs were detected in the seven audited pages.
+- No broken in-page fragment links were detected in the seven audited pages.
+- All seven pages contain learning content and at least one self-assessment or recall feature.
+- Image elements are present, but image presence alone does not verify scientific accuracy, accessibility or reuse permission.
+- The existing Google Analytics measurement ID was found in the audited page templates.
+- No obvious unfinished placeholder strings such as TODO, TBD or lorem ipsum were detected.
+
+### Priority remediation
+
+1. Expand the head and neck, thorax, abdomen and lower limb pages before describing the regional curriculum as comprehensive.
+2. Build the abdomen as a full regional course rather than treating abdominal wall anatomy as equivalent to the whole abdomen.
+3. Separate pelvis and perineum into a coherent course sequence while retaining the existing dedicated perineum lesson and its navigation.
+4. Add consistent, detailed tables for every clinically important muscle group, including origin, insertion, action, innervation and clinical testing.
+5. Add labelled, open-licence anatomical illustrations and radiology examples with source, creator, licence and attribution recorded beside each image.
+6. Strengthen references on every page with identifiable editions and, where relevant, primary research or authoritative open resources. Generic textbook titles without edition details are not a complete reference list.
+7. Perform a specialist anatomical fact-check and a browser-based mobile, keyboard and screen-reader review before marking the course complete.
+
+### Overall status
+
+**Regional anatomy: expanded but not yet complete.** The upper limb page is the most developed. The other six pages have meaningful foundations and selected advanced sections, but their current length and topic coverage do not yet meet the intended comprehensive, clinically oriented standard. No page should be labelled complete solely because it contains an advanced heading or a muscle table.
