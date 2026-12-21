@@ -1,4 +1,4 @@
-const CACHE_NAME = "anatomistvitalis-pwa-v87";
+const CACHE_NAME = "anatomistvitalis-pwa-v88";
 const CORE_ASSETS = [
   "topics/gross-anatomy/",
   "topics/embryology/",
@@ -41,6 +41,8 @@ const CORE_ASSETS = [
   "./topics/physiotherapy/index.html",
   "./topics/pathology/index.html",
   "./topics/physiology/index.html",
+  "./topics/thoracic-organs-anatomy/thoracic-organs-and-relations/index.html",
+  "./topics/abdominal-wall-anatomy/abdominal-viscera-and-peritoneum/index.html",
   "./topics/nutrition-physiology/index.html",
   "./topics/introduction-to-anatomy/index.html",
   "./topics/gross-anatomy/index.html",
