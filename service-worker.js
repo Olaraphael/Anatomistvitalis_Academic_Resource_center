@@ -1,4 +1,4 @@
-const CACHE_NAME = "anatomistvitalis-pwa-v92";
+const CACHE_NAME = "anatomistvitalis-pwa-v93";
 const CORE_ASSETS = [
   "topics/gross-anatomy/",
   "topics/embryology/",
