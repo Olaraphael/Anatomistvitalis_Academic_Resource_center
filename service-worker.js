@@ -1,4 +1,4 @@
-const CACHE_NAME = "anatomistvitalis-pwa-v86";
+const CACHE_NAME = "anatomistvitalis-pwa-v87";
 const CORE_ASSETS = [
   "topics/gross-anatomy/",
   "topics/embryology/",
@@ -41,6 +41,7 @@ const CORE_ASSETS = [
   "./topics/physiotherapy/index.html",
   "./topics/pathology/index.html",
   "./topics/physiology/index.html",
+  "./topics/nutrition-physiology/index.html",
   "./topics/introduction-to-anatomy/index.html",
   "./topics/gross-anatomy/index.html",
   "./neuroanatomy/index.html",
