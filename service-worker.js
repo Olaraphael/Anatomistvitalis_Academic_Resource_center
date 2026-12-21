@@ -1,4 +1,4 @@
-const CACHE_NAME = "anatomistvitalis-pwa-v88";
+const CACHE_NAME = "anatomistvitalis-pwa-v89";
 const CORE_ASSETS = [
   "topics/gross-anatomy/",
   "topics/embryology/",
@@ -46,6 +46,9 @@ const CORE_ASSETS = [
   "./topics/nutrition-physiology/index.html",
   "./topics/introduction-to-anatomy/index.html",
   "./topics/gross-anatomy/index.html",
+  "./topics/upper-limb-regional-anatomy/advanced-upper-limb-clinical-localisation/index.html",
+  "./topics/lower-limb-regional-anatomy/advanced-lower-limb-and-foot/index.html",
+  "./topics/pelvis-perineum-anatomy/advanced-pelvic-muscles/index.html",
   "./neuroanatomy/index.html",
   "./systemic-embryology/index.html",
   "./systemic-histology/index.html",
