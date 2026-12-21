@@ -1,6 +1,8 @@
-const CACHE_NAME = "anatomistvitalis-pwa-v76";
+const CACHE_NAME = "anatomistvitalis-pwa-v77";
 const CORE_ASSETS = [
   "topics/gross-anatomy/",
+  "topics/embryology/",
+  "topics/histology/",
   "topics/introduction-to-anatomy/",
   "topics/upper-limb-regional-anatomy/advanced-upper-limb-clinical-localisation/",
   "topics/perineum-pudendal-nerve/advanced-perineum-and-sphincters/",
@@ -40,6 +42,8 @@ const CORE_ASSETS = [
   "./topics/pathology/index.html",
   "./topics/physiology/index.html",
   "./topics/anatomy/index.html",
+  "./topics/embryology/index.html",
+  "./topics/histology/index.html",
   "./diagrams/cerebral-arterial-circulation.svg",
   "./diagrams/research-project-writing-roadmap.svg",
   "./topics/bone/index.html",
